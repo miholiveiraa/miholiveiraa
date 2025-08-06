@@ -1,7 +1,8 @@
-## Hi there 👋
+Boa tarde! 👋
 
-<!--
-**miholiveiraa/miholiveiraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-Sou a Miiholiveiraa e vou falar de mim:
+-Fiz 18 a um mês e 5 dias atrás.
+-
 
 Here are some ideas to get you started:
 
@@ -13,4 +14,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
